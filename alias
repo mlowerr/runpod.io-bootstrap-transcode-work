@@ -1,4 +1,4 @@
 #!/bin/bash
 alias ft='/ffmpeg_utility_scripts/cross-platform/file-type-report.py .'
 alias ftr='/ffmpeg_utility_scripts/cross-platform/file-type-report.py -r .'
-export tc=/'ffmpeg_utility_scripts/cross-platform/unix/video'
+export tc=/'ffmpeg_utility_scripts/unix/video'
